@@ -1,147 +1,58 @@
-👋 Hi, I’m Yejun
+<img src="assets/hero.svg" width="100%" alt="Hi, I'm Yejun. I build things with data. A shuttlecock flies over a net, leaving data points that a curve is fitted to.">
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=yejunkim28&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+- Student in Seoul who likes building things around sports, math, and tools other students can use
+- Secretary of SIS's Data Science Club, where I plan and teach lessons
 
+## Projects
 
+<a href="https://github.com/SIS-Coding-Club/Soccer-Model"><img src="assets/soccer.svg" width="100%" alt="Soccer Player Model"></a>
 
-⸻
+- Uses a player's past seasons to predict their next one
+- Covers expected goals, chance creation, ball progression, and defending
+- I scraped and cleaned the data, trained on earlier seasons, and tested on 2024 onward
 
-🧠 About Me
+`Python` `pandas` `scikit-learn` `XGBoost` · **[See the code](https://github.com/SIS-Coding-Club/Soccer-Model)**
 
-I focus on data science, machine learning, and applied mathematics, especially in sports analytics and computer vision. I prefer projects with clear metrics, testable assumptions, and interpretable results.
+<br>
 
-I primarily work in Python and care more about why a model works (or fails) than blindly improving accuracy.
+<img src="assets/wealth.svg" width="100%" alt="Disability and Wealth: median net worth falls from $289k with no functional limitations to $34k with six">
 
-⸻
+- Studied how disability relates to money, using 2024 Census survey data on 15,000+ U.S. households
+- Median net worth: **$147k** for households with a disability, **$289k** for those without
+- About 95% of the adjusted gap remained after accounting for income
+- Compared four models for predicting financial hardship
+- I worked on the exploratory analysis and the modeling, in a team of four at the Wharton Global Youth Data Science Academy
 
-🔎 What I’m Interested In (Click to Expand)
+<sub>Coin stacks: median net worth by number of functional limitations, 0 to 6.</sub>
 
-<details>
-<summary><b>Machine Learning</b></summary>
+`R` `Python` `XGBoost` `glmnet` · Team project, private repo
 
+<br>
 
-	•	Feature engineering and leakage control
-	•	Model evaluation and baselines
-	•	Trade-offs between accuracy and interpretability
+<a href="https://yejunkim28.github.io/ap-stats-calculator"><img src="assets/nspire.svg" width="100%" alt="TI-Nspire Guide for AP Statistics"></a>
 
-</details>
+- Free practice site for using the TI-Nspire CX II in AP Stats
+- Units 1 and 2 are done: 14 topics, with problems that check your answer
+- Shows what to write on the exam and common mistakes to avoid
+- Key-by-key walkthroughs in progress, with Units 3, 4, and 5 coming later
 
+`JavaScript` `Node.js` `GitHub Pages` · **[Try it live](https://yejunkim28.github.io/ap-stats-calculator)** · [See the code](https://github.com/yejunkim28/ap-stats-calculator)
 
-<details>
-<summary><b>Sports Analytics</b></summary>
+<br>
 
+<a href="https://github.com/yejunkim28/rational_function_analyzer"><img src="assets/rational.svg" width="100%" alt="Rational Function Analyzer"></a>
 
-	•	Player performance modeling
-	•	Metric design and validation
-	•	Translating raw stats into decision-ready insights
+- Type in a rational function and it simplifies it
+- Finds the asymptotes, holes, and intercepts
+- Graphs the result
 
-</details>
+`Python` `SymPy` `Streamlit` `Plotly` · **[See the code](https://github.com/yejunkim28/rational_function_analyzer)**
 
+## Working on now
 
-<details>
-<summary><b>Computer Vision</b></summary>
+<img src="assets/guide-runner.svg" width="100%" alt="Guide Runner: two runners holding a tether run in step past the Seoul skyline">
 
+- Mobile app that matches visually impaired runners with guide runners
+- Planned for launch in Korea
 
-	•	Action classification from video
-	•	Motion, speed, and occlusion challenges
-	•	Dataset quality over model complexity
-
-</details>
-
-
-
-⸻
-
-🚀 Featured Projects
-
-⚽ Soccer Performance Prediction
-
-Goal: Predict future player stats using historical match and season-level data.
-
-Key Work
-	•	Rolling-window and lag-based features
-	•	Regression vs classification framing
-	•	Error analysis by player role and minutes played
-
-Skills Used: Python, pandas, scikit-learn
-
-⸻
-
-⚾ MLB OBP-Weighted Offensive Value Model
-
-Goal: Build a more realistic offensive contribution metric using OBP-weighted run creation ideas.
-
-Key Work
-	•	Custom metric formulation
-	•	Comparison against traditional sabermetrics
-	•	Sensitivity analysis on weight choices
-
-Skills Used: Data analysis, statistics, model validation
-
-⸻
-
-🏸 Badminton Action Classification
-
-Goal: Classify badminton actions (smash, clear, drop, etc.) from video.
-
-Key Work
-	•	Action labeling and dataset design
-	•	Frame-level vs sequence-level modeling
-	•	Performance trade-offs under motion blur
-
-Skills Used: OpenCV, ML pipelines, video preprocessing
-
-⸻
-
-🛠 Tech Stack
-
-Languages
-
-Python
-
-Libraries / Tools
-
-NumPy, pandas, scikit-learn
-OpenCV
-Git & GitHub
-
-Core Concepts
-
-Feature engineering
-Model evaluation
-Metric design
-Bias & failure analysis
-
-
-⸻
-
-📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=yejunkim28&show_icons=true&hide_title=true" />
-</p>
-
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yejunkim28&layout=compact" />
-</p>
-
-
-
-⸻
-
-📌 How I Work
-	•	Start with a baseline before complex models
-	•	Question the data before tuning hyperparameters
-	•	Prefer explainable failure over unexplained success
-
-⸻
-
-📬 Contact
-	•	📧 School Email: @stu.siskorea.org
-
-⸻
-
-GitHub is where I test ideas, break assumptions, and refine models — not just where I store finished code.
+`React Native` `Expo` `Supabase`
