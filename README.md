@@ -3,7 +3,7 @@
 - Student in Seoul who likes building things around sports, math, and tools other students can use
 - Secretary of SIS's Data Science Club, where I plan and teach lessons
 
-## Projects
+# Projects
 
 <a href="https://github.com/SIS-Coding-Club/Soccer-Model"><img src="assets/soccer.svg" width="100%" alt="Soccer Player Model"></a>
 
@@ -48,7 +48,7 @@
 
 `Python` `SymPy` `Streamlit` `Plotly` · **[See the code](https://github.com/yejunkim28/rational_function_analyzer)**
 
-## Working on now
+# Working on now
 
 <img src="assets/guide-runner.svg" width="100%" alt="Guide Runner: two runners holding a tether run in step past the Seoul skyline">
 
